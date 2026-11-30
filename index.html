@@ -61,20 +61,20 @@
 <script src="content/listening-official.js?v=1" charset="utf-8"></script>
 <script src="content/reading.js" charset="utf-8"></script>
 <script src="content/reading-more.js" charset="utf-8"></script>
-<script src="content/explain.js" charset="utf-8"></script>
-<script src="content/explain-ui.js" charset="utf-8"></script>
+
+
 <script src="content/writing.js" charset="utf-8"></script>
 <script src="content/writing-more.js" charset="utf-8"></script>
 <script src="content/speaking.js" charset="utf-8"></script>
 <script src="content/speaking-more.js" charset="utf-8"></script>
 <script src="content/drills.js" charset="utf-8"></script>
 <script src="content/drills-more.js" charset="utf-8"></script>
-<script src="content/related-tpl.js" charset="utf-8"></script>
-<script src="content/related-mis.js" charset="utf-8"></script>
-<script src="content/related.js?v=10" charset="utf-8"></script>
-<script src="study.js?v=12" charset="utf-8"></script>
+
+
+
+<script src="content/related.js?v=10" charset="utf-8"></script><script src="study.js?v=12" charset="utf-8"></script>
 <script src="words.js" charset="utf-8"></script>
 <script src="app.js?v=11" charset="utf-8"></script>
-<script src="nav-more.js?v=11" charset="utf-8"></script>
+<script src="nav-more.js?v=11" charset="utf-8"></script><script>/* perf 11-29: per-question explanations + item-sheet "related" pools (related.js itself stays: it registers UI labels) load right after the first render (ordered, parallel download) instead of blocking it; a deep-linked open item re-renders once they arrive */(function(){var L=["content/explain.js","content/explain-ui.js","content/related-tpl.js","content/related-mis.js"],n=L.length;function done(){if(--n)return;var A=window.IELTS_APP;if(A&&document.body.classList.contains("lock")&&document.querySelector(".sheet .d-head"))A.render()}L.forEach(function(u){var s=document.createElement("script");s.src=u;s.charset="utf-8";s.async=false;s.onload=s.onerror=done;document.body.appendChild(s)})})()</script>
 </body>
 </html>
